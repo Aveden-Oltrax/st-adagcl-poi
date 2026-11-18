@@ -1,0 +1,31 @@
+[st_adagcl_nocl/nyc/seed1] {'dim': 64, 'layers': 3, 'lr': 0.001, 'l2': 0.0001, 'tau': 0.2, 'lambda_cl': 0, 'edge_drop': 0.1, 'eps': 0.1, 'beta': 0.001, 'mask_temp': 0.5, 'scorer_rank': 8, 'denoise_every': 4, 'time': True, 'denoise': True, 'max_epochs': 200, 'eval_every': 5, 'patience': 4, 'batch': 1024}
+epoch   5 0.1s loss {'bpr': 11.331387042999268} val NDCG@20 0.0487 Acc@20 0.1129
+epoch  10 0.1s loss {'bpr': 9.7272127866745} val NDCG@20 0.0484 Acc@20 0.1124
+epoch  15 0.1s loss {'bpr': 9.108850836753845} val NDCG@20 0.0487 Acc@20 0.1139
+epoch  20 0.1s loss {'bpr': 8.564943194389343} val NDCG@20 0.0521 Acc@20 0.1239
+epoch  25 0.1s loss {'bpr': 7.942710757255554} val NDCG@20 0.0540 Acc@20 0.1335
+epoch  30 0.1s loss {'bpr': 7.471073538064957} val NDCG@20 0.0535 Acc@20 0.1325
+epoch  35 0.1s loss {'bpr': 6.954375356435776} val NDCG@20 0.0543 Acc@20 0.1330
+epoch  40 0.1s loss {'bpr': 6.577177047729492} val NDCG@20 0.0559 Acc@20 0.1359
+epoch  45 0.1s loss {'bpr': 6.312978357076645} val NDCG@20 0.0562 Acc@20 0.1349
+epoch  50 0.1s loss {'bpr': 5.949982166290283} val NDCG@20 0.0570 Acc@20 0.1330
+epoch  55 0.1s loss {'bpr': 5.742531985044479} val NDCG@20 0.0580 Acc@20 0.1354
+epoch  60 0.1s loss {'bpr': 5.405513435602188} val NDCG@20 0.0587 Acc@20 0.1388
+epoch  65 0.1s loss {'bpr': 5.122877895832062} val NDCG@20 0.0590 Acc@20 0.1373
+epoch  70 0.1s loss {'bpr': 4.97137638926506} val NDCG@20 0.0606 Acc@20 0.1407
+epoch  75 0.1s loss {'bpr': 4.786924093961716} val NDCG@20 0.0628 Acc@20 0.1435
+epoch  80 0.1s loss {'bpr': 4.533045470714569} val NDCG@20 0.0631 Acc@20 0.1450
+epoch  85 0.1s loss {'bpr': 4.340191811323166} val NDCG@20 0.0637 Acc@20 0.1469
+epoch  90 0.1s loss {'bpr': 4.104956969618797} val NDCG@20 0.0637 Acc@20 0.1478
+epoch  95 0.1s loss {'bpr': 3.997749611735344} val NDCG@20 0.0644 Acc@20 0.1493
+epoch 100 0.1s loss {'bpr': 3.777330294251442} val NDCG@20 0.0633 Acc@20 0.1450
+epoch 105 0.1s loss {'bpr': 3.638382077217102} val NDCG@20 0.0647 Acc@20 0.1488
+epoch 110 0.1s loss {'bpr': 3.4475655406713486} val NDCG@20 0.0649 Acc@20 0.1483
+epoch 115 0.1s loss {'bpr': 3.328611344099045} val NDCG@20 0.0648 Acc@20 0.1517
+epoch 120 0.1s loss {'bpr': 3.1688175946474075} val NDCG@20 0.0654 Acc@20 0.1507
+epoch 125 0.1s loss {'bpr': 3.0501126646995544} val NDCG@20 0.0639 Acc@20 0.1498
+epoch 130 0.1s loss {'bpr': 2.9564530104398727} val NDCG@20 0.0640 Acc@20 0.1507
+epoch 135 0.1s loss {'bpr': 2.7845983505249023} val NDCG@20 0.0648 Acc@20 0.1531
+epoch 140 0.1s loss {'bpr': 2.759466841816902} val NDCG@20 0.0636 Acc@20 0.1493
+TEST event {'Acc@10': 0.0947, 'NDCG@10': 0.047, 'Acc@20': 0.141, 'NDCG@20': 0.0586, 'MRR@20': 0.0358}
+TEST user  {'Recall@10': 0.0682, 'NDCG@10': 0.0467, 'Recall@20': 0.1082, 'NDCG@20': 0.0605}

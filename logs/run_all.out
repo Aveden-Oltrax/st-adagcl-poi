@@ -1,0 +1,20 @@
+== simgcl_lam0.05 / nyc / seed 0  11:29
+== simgcl_lam0.1 / nyc / seed 0  11:30
+== simgcl_lam0.2 / nyc / seed 0  11:31
+== sgl_lam0.05 / nyc / seed 0  11:32
+== sgl_lam0.1 / nyc / seed 0  11:32
+== sgl_lam0.2 / nyc / seed 0  11:33
+selected lambda_cl on nyc : {"simgcl":0.05,"sgl":0.05,"st_adagcl":0.05}
+== sgl / nyc / seed 0  11:34
+== simgcl / nyc / seed 0  11:34
+== st_adagcl / nyc / seed 0  11:35
+== st_adagcl_nodenoise / nyc / seed 0  11:36
+== st_adagcl_notime / nyc / seed 0  11:37
+== sgl / nyc / seed 1  11:38
+== simgcl / nyc / seed 1  11:38
+== st_adagcl / nyc / seed 1  11:39
+== st_adagcl_nodenoise / nyc / seed 1  11:40
+== st_adagcl_notime / nyc / seed 1  11:41
+== sgl / nyc / seed 2  11:42
+== simgcl / nyc / seed 2  11:42
+== st_adagcl / nyc / seed 2  11:43

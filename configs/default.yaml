@@ -1,0 +1,25 @@
+# Shared hyperparameters; per-dataset overrides below, per-run overrides via --set key=value
+dim: 64
+layers: 3
+lr: 0.001
+l2: 0.0001
+tau: 0.2
+lambda_cl: 0.1
+edge_drop: 0.1      # SGL
+eps: 0.1            # SimGCL and ST-AdaGCL generative view
+beta: 0.001         # ST-AdaGCL edge-keep penalty
+mask_temp: 0.5      # ST-AdaGCL relaxed Bernoulli temperature
+scorer_rank: 8      # ST-AdaGCL edge scorer interaction rank
+denoise_every: 4    # ST-AdaGCL: update the edge scorer every k-th step
+time: false
+denoise: true
+max_epochs: 100
+eval_every: 5
+patience: 4         # evaluations without val NDCG@20 improvement before stopping
+
+datasets:
+  gowalla: {batch: 8192, lr: 0.002}
+  nyc: {batch: 1024, max_epochs: 200}
+
+models:
+  st_adagcl: {time: true}

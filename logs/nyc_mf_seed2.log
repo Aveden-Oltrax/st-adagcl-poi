@@ -1,0 +1,24 @@
+[mf/nyc/seed2] {'dim': 64, 'layers': 3, 'lr': 0.001, 'l2': 0.0001, 'tau': 0.2, 'lambda_cl': 0.1, 'edge_drop': 0.1, 'eps': 0.1, 'beta': 0.001, 'mask_temp': 0.5, 'scorer_rank': 8, 'denoise_every': 4, 'time': False, 'denoise': True, 'max_epochs': 200, 'eval_every': 5, 'patience': 4, 'batch': 1024}
+epoch   5 0.1s loss {'bpr': 11.527612090110779} val NDCG@20 0.0074 Acc@20 0.0215
+epoch  10 0.1s loss {'bpr': 11.151169419288635} val NDCG@20 0.0085 Acc@20 0.0230
+epoch  15 0.1s loss {'bpr': 10.679144442081451} val NDCG@20 0.0103 Acc@20 0.0273
+epoch  20 0.1s loss {'bpr': 10.090618908405304} val NDCG@20 0.0163 Acc@20 0.0421
+epoch  25 0.1s loss {'bpr': 9.31572550535202} val NDCG@20 0.0208 Acc@20 0.0493
+epoch  30 0.1s loss {'bpr': 8.385608106851578} val NDCG@20 0.0280 Acc@20 0.0689
+epoch  35 0.1s loss {'bpr': 7.4343172907829285} val NDCG@20 0.0312 Acc@20 0.0751
+epoch  40 0.1s loss {'bpr': 6.481166332960129} val NDCG@20 0.0347 Acc@20 0.0856
+epoch  45 0.1s loss {'bpr': 5.699319809675217} val NDCG@20 0.0371 Acc@20 0.0938
+epoch  50 0.1s loss {'bpr': 4.960721164941788} val NDCG@20 0.0387 Acc@20 0.0990
+epoch  55 0.1s loss {'bpr': 4.373786970973015} val NDCG@20 0.0391 Acc@20 0.1014
+epoch  60 0.1s loss {'bpr': 3.835200145840645} val NDCG@20 0.0403 Acc@20 0.1077
+epoch  65 0.1s loss {'bpr': 3.35988487303257} val NDCG@20 0.0405 Acc@20 0.1086
+epoch  70 0.1s loss {'bpr': 2.996482700109482} val NDCG@20 0.0409 Acc@20 0.1086
+epoch  75 0.1s loss {'bpr': 2.669646829366684} val NDCG@20 0.0417 Acc@20 0.1091
+epoch  80 0.1s loss {'bpr': 2.3990994542837143} val NDCG@20 0.0417 Acc@20 0.1100
+epoch  85 0.1s loss {'bpr': 2.170890800654888} val NDCG@20 0.0417 Acc@20 0.1100
+epoch  90 0.1s loss {'bpr': 1.933063693344593} val NDCG@20 0.0416 Acc@20 0.1096
+epoch  95 0.1s loss {'bpr': 1.7745779305696487} val NDCG@20 0.0409 Acc@20 0.1057
+epoch 100 0.1s loss {'bpr': 1.6192253455519676} val NDCG@20 0.0403 Acc@20 0.1029
+epoch 105 0.1s loss {'bpr': 1.4745369851589203} val NDCG@20 0.0403 Acc@20 0.1033
+TEST event {'Acc@10': 0.0543, 'NDCG@10': 0.0286, 'Acc@20': 0.0883, 'NDCG@20': 0.0371, 'MRR@20': 0.023}
+TEST user  {'Recall@10': 0.0563, 'NDCG@10': 0.0403, 'Recall@20': 0.0916, 'NDCG@20': 0.0525}

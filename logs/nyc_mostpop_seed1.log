@@ -1,0 +1,3 @@
+[mostpop/nyc/seed1] {'dim': 64, 'layers': 3, 'lr': 0.001, 'l2': 0.0001, 'tau': 0.2, 'lambda_cl': 0.1, 'edge_drop': 0.1, 'eps': 0.1, 'beta': 0.001, 'mask_temp': 0.5, 'scorer_rank': 8, 'denoise_every': 4, 'time': False, 'denoise': True, 'max_epochs': 200, 'eval_every': 5, 'patience': 4, 'batch': 1024}
+TEST event {'Acc@10': 0.0756, 'NDCG@10': 0.0405, 'Acc@20': 0.105, 'NDCG@20': 0.0478, 'MRR@20': 0.0317}
+TEST user  {'Recall@10': 0.0761, 'NDCG@10': 0.0565, 'Recall@20': 0.1066, 'NDCG@20': 0.067}

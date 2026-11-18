@@ -1,0 +1,65 @@
+{
+  "model": "mostpop",
+  "tag": "mostpop",
+  "dataset": "gowalla",
+  "seed": 2,
+  "config": {
+    "dim": 64,
+    "layers": 3,
+    "lr": 0.002,
+    "l2": 0.0001,
+    "tau": 0.2,
+    "lambda_cl": 0.1,
+    "edge_drop": 0.1,
+    "eps": 0.1,
+    "beta": 0.001,
+    "mask_temp": 0.5,
+    "scorer_rank": 8,
+    "denoise_every": 4,
+    "time": false,
+    "denoise": true,
+    "max_epochs": 100,
+    "eval_every": 5,
+    "patience": 4,
+    "batch": 8192
+  },
+  "best_val_NDCG@20": -1.0,
+  "epochs_run": 0,
+  "sec_per_epoch": 0.0,
+  "latency_ms": 0.26330000400776044,
+  "test_event": {
+    "Acc@10": 0.018873900092443593,
+    "NDCG@10": 0.008902660509288392,
+    "Acc@20": 0.027792994830006506,
+    "NDCG@20": 0.01112277313677911,
+    "MRR@20": 0.0065372152718534545,
+    "groups": {
+      "dense": {
+        "events": 73902,
+        "Acc@20": 0.02382885442883819,
+        "NDCG@20": 0.009589384669006799
+      },
+      "medium": {
+        "events": 22408,
+        "Acc@20": 0.034630489111031774,
+        "NDCG@20": 0.014156073479553288
+      },
+      "sparse": {
+        "events": 20518,
+        "Acc@20": 0.03460376254995614,
+        "NDCG@20": 0.013333041216729674
+      }
+    }
+  },
+  "test_user": {
+    "Recall@10": 0.021686641529990183,
+    "NDCG@10": 0.014722455923896748,
+    "Recall@20": 0.031976026207768314,
+    "NDCG@20": 0.018036973683223736
+  },
+  "sparsity_cuts": [
+    12.0,
+    23.0
+  ],
+  "history": []
+}

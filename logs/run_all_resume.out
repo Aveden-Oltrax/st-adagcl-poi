@@ -1,0 +1,25 @@
+﻿selected lambda_cl on nyc : {"simgcl":0.05,"sgl":0.05,"st_adagcl":0.05}
+== st_adagcl / nyc / seed 2  12:38
+== st_adagcl_nodenoise / nyc / seed 2  12:39
+== st_adagcl_notime / nyc / seed 2  12:39
+== mostpop / gowalla / seed 0  12:40
+== mf / gowalla / seed 0  12:40
+== lightgcn / gowalla / seed 0  12:42
+== sgl / gowalla / seed 0  12:48
+== simgcl / gowalla / seed 0  12:56
+== st_adagcl / gowalla / seed 0  13:04
+== st_adagcl_nocl / gowalla / seed 0  13:30
+== st_adagcl_nodenoise / gowalla / seed 0  13:36
+== st_adagcl_notime / gowalla / seed 0  13:59
+== mostpop / gowalla / seed 1  14:17
+== mf / gowalla / seed 1  14:18
+== lightgcn / gowalla / seed 1  14:20
+== sgl / gowalla / seed 1  14:27
+== simgcl / gowalla / seed 1  14:38
+== st_adagcl / gowalla / seed 1  14:49
+== mostpop / gowalla / seed 2  09:04
+== mf / gowalla / seed 2  09:04
+== lightgcn / gowalla / seed 2  09:06
+== sgl / gowalla / seed 2  09:17
+== simgcl / gowalla / seed 2  09:56
+== st_adagcl / gowalla / seed 2  10:28

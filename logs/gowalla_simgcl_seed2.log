@@ -1,0 +1,10 @@
+[simgcl/gowalla/seed2] {'dim': 64, 'layers': 3, 'lr': 0.002, 'l2': 0.0001, 'tau': 0.2, 'lambda_cl': 0.1, 'edge_drop': 0.1, 'eps': 0.1, 'beta': 0.001, 'mask_temp': 0.5, 'scorer_rank': 8, 'denoise_every': 4, 'time': False, 'denoise': True, 'max_epochs': 100, 'eval_every': 5, 'patience': 4, 'batch': 8192}
+epoch   5 67.5s loss {'bpr': 46.24358108639717, 'cl': 829.2308397293091} val NDCG@20 0.0379 Acc@20 0.0868
+epoch  10 64.8s loss {'bpr': 11.95158027112484, 'cl': 869.3628549575806} val NDCG@20 0.0488 Acc@20 0.1117
+epoch  15 64.9s loss {'bpr': 6.923496752977371, 'cl': 847.0802335739136} val NDCG@20 0.0491 Acc@20 0.1126
+epoch  20 64.8s loss {'bpr': 5.138892982155085, 'cl': 832.3468570709229} val NDCG@20 0.0490 Acc@20 0.1128
+epoch  25 65.1s loss {'bpr': 4.169016554951668, 'cl': 822.7775344848633} val NDCG@20 0.0488 Acc@20 0.1120
+epoch  30 14.3s loss {'bpr': 3.5484344884753227, 'cl': 816.3517303466797} val NDCG@20 0.0487 Acc@20 0.1118
+epoch  35 20.1s loss {'bpr': 3.1239443235099316, 'cl': 811.5642318725586} val NDCG@20 0.0482 Acc@20 0.1106
+TEST event {'Acc@10': 0.065, 'NDCG@10': 0.0344, 'Acc@20': 0.1006, 'NDCG@20': 0.0434, 'MRR@20': 0.0276}
+TEST user  {'Recall@10': 0.0834, 'NDCG@10': 0.0618, 'Recall@20': 0.1267, 'NDCG@20': 0.0761}

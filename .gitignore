@@ -1,0 +1,10 @@
+# environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+
+# raw downloads and prepared splits (re-created by prepare.py)
+data/
+
+# trained embeddings (re-created by train.py --save-emb)
+results/**/*_emb/

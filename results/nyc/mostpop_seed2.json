@@ -1,0 +1,65 @@
+{
+  "model": "mostpop",
+  "tag": "mostpop",
+  "dataset": "nyc",
+  "seed": 2,
+  "config": {
+    "dim": 64,
+    "layers": 3,
+    "lr": 0.001,
+    "l2": 0.0001,
+    "tau": 0.2,
+    "lambda_cl": 0.1,
+    "edge_drop": 0.1,
+    "eps": 0.1,
+    "beta": 0.001,
+    "mask_temp": 0.5,
+    "scorer_rank": 8,
+    "denoise_every": 4,
+    "time": false,
+    "denoise": true,
+    "max_epochs": 200,
+    "eval_every": 5,
+    "patience": 4,
+    "batch": 1024
+  },
+  "best_val_NDCG@20": -1.0,
+  "epochs_run": 0,
+  "sec_per_epoch": 0.0,
+  "latency_ms": 0.14830000009169453,
+  "test_event": {
+    "Acc@10": 0.07564356435643564,
+    "NDCG@10": 0.04049397160137478,
+    "Acc@20": 0.10495049504950495,
+    "NDCG@20": 0.047795990713241386,
+    "MRR@20": 0.03167973964238869,
+    "groups": {
+      "dense": {
+        "events": 1213,
+        "Acc@20": 0.09480626545754328,
+        "NDCG@20": 0.04422694389903218
+      },
+      "medium": {
+        "events": 729,
+        "Acc@20": 0.11385459533607682,
+        "NDCG@20": 0.05561122616302834
+      },
+      "sparse": {
+        "events": 583,
+        "Acc@20": 0.11492281303602059,
+        "NDCG@20": 0.04544941634401511
+      }
+    }
+  },
+  "test_user": {
+    "Recall@10": 0.07612058896739234,
+    "NDCG@10": 0.05652794164580407,
+    "Recall@20": 0.10659046087272867,
+    "NDCG@20": 0.06698898991043634
+  },
+  "sparsity_cuts": [
+    15.0,
+    22.0
+  ],
+  "history": []
+}

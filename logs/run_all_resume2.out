@@ -1,0 +1,30 @@
+﻿selected lambda_cl on nyc : {"simgcl":0.05,"sgl":0.05,"st_adagcl":0.05}
+== st_adagcl / gowalla / seed 2  13:15
+gowalla  lightgcn               seeds=3 {'Acc@10': np.float64(0.064), 'Acc@20': np.float64(0.0983), 'NDCG@10': np.float64(0.0342), 'NDCG@20': np.float64(0.0429)}
+gowalla  mf                     seeds=3 {'Acc@10': np.float64(0.0534), 'Acc@20': np.float64(0.0821), 'NDCG@10': np.float64(0.0286), 'NDCG@20': np.float64(0.0358)}
+gowalla  mostpop                seeds=3 {'Acc@10': np.float64(0.0189), 'Acc@20': np.float64(0.0278), 'NDCG@10': np.float64(0.0089), 'NDCG@20': np.float64(0.0111)}
+gowalla  sgl                    seeds=3 {'Acc@10': np.float64(0.067), 'Acc@20': np.float64(0.1038), 'NDCG@10': np.float64(0.0357), 'NDCG@20': np.float64(0.0449)}
+gowalla  simgcl                 seeds=3 {'Acc@10': np.float64(0.0651), 'Acc@20': np.float64(0.1009), 'NDCG@10': np.float64(0.0344), 'NDCG@20': np.float64(0.0434)}
+gowalla  st_adagcl              seeds=3 {'Acc@10': np.float64(0.0699), 'Acc@20': np.float64(0.1078), 'NDCG@10': np.float64(0.0372), 'NDCG@20': np.float64(0.0467)}
+gowalla  st_adagcl_nocl         seeds=1 {'Acc@10': np.float64(0.0699), 'Acc@20': np.float64(0.1077), 'NDCG@10': np.float64(0.0369), 'NDCG@20': np.float64(0.0464)}
+gowalla  st_adagcl_nodenoise    seeds=1 {'Acc@10': np.float64(0.0703), 'Acc@20': np.float64(0.1092), 'NDCG@10': np.float64(0.0372), 'NDCG@20': np.float64(0.047)}
+gowalla  st_adagcl_notime       seeds=1 {'Acc@10': np.float64(0.0638), 'Acc@20': np.float64(0.0994), 'NDCG@10': np.float64(0.0337), 'NDCG@20': np.float64(0.0427)}
+nyc      lightgcn               seeds=3 {'Acc@10': np.float64(0.0752), 'Acc@20': np.float64(0.1138), 'NDCG@10': np.float64(0.0411), 'NDCG@20': np.float64(0.0507)}
+nyc      mf                     seeds=3 {'Acc@10': np.float64(0.0594), 'Acc@20': np.float64(0.0914), 'NDCG@10': np.float64(0.0309), 'NDCG@20': np.float64(0.0389)}
+nyc      mostpop                seeds=3 {'Acc@10': np.float64(0.0756), 'Acc@20': np.float64(0.105), 'NDCG@10': np.float64(0.0405), 'NDCG@20': np.float64(0.0478)}
+nyc      sgl                    seeds=3 {'Acc@10': np.float64(0.0635), 'Acc@20': np.float64(0.0985), 'NDCG@10': np.float64(0.0325), 'NDCG@20': np.float64(0.0413)}
+nyc      sgl_lam0.05            seeds=1 {'Acc@10': np.float64(0.063), 'Acc@20': np.float64(0.1006), 'NDCG@10': np.float64(0.0328), 'NDCG@20': np.float64(0.0423)}
+nyc      sgl_lam0.1             seeds=1 {'Acc@10': np.float64(0.0523), 'Acc@20': np.float64(0.0875), 'NDCG@10': np.float64(0.0284), 'NDCG@20': np.float64(0.0373)}
+nyc      sgl_lam0.2             seeds=1 {'Acc@10': np.float64(0.0475), 'Acc@20': np.float64(0.078), 'NDCG@10': np.float64(0.0267), 'NDCG@20': np.float64(0.0343)}
+nyc      simgcl                 seeds=3 {'Acc@10': np.float64(0.0503), 'Acc@20': np.float64(0.0807), 'NDCG@10': np.float64(0.0264), 'NDCG@20': np.float64(0.034)}
+nyc      simgcl_lam0.05         seeds=1 {'Acc@10': np.float64(0.0495), 'Acc@20': np.float64(0.0816), 'NDCG@10': np.float64(0.0273), 'NDCG@20': np.float64(0.0353)}
+nyc      simgcl_lam0.1          seeds=1 {'Acc@10': np.float64(0.0392), 'Acc@20': np.float64(0.065), 'NDCG@10': np.float64(0.0218), 'NDCG@20': np.float64(0.0283)}
+nyc      simgcl_lam0.2          seeds=1 {'Acc@10': np.float64(0.0301), 'Acc@20': np.float64(0.0535), 'NDCG@10': np.float64(0.0174), 'NDCG@20': np.float64(0.0232)}
+nyc      st_adagcl              seeds=3 {'Acc@10': np.float64(0.0867), 'Acc@20': np.float64(0.1353), 'NDCG@10': np.float64(0.0464), 'NDCG@20': np.float64(0.0586)}
+nyc      st_adagcl_lam0.05      seeds=1 {'Acc@10': np.float64(0.0871), 'Acc@20': np.float64(0.1366), 'NDCG@10': np.float64(0.0459), 'NDCG@20': np.float64(0.0583)}
+nyc      st_adagcl_lam0.1       seeds=1 {'Acc@10': np.float64(0.0836), 'Acc@20': np.float64(0.1291), 'NDCG@10': np.float64(0.0448), 'NDCG@20': np.float64(0.0561)}
+nyc      st_adagcl_lam0.2       seeds=1 {'Acc@10': np.float64(0.0792), 'Acc@20': np.float64(0.1149), 'NDCG@10': np.float64(0.0433), 'NDCG@20': np.float64(0.0522)}
+nyc      st_adagcl_nocl         seeds=3 {'Acc@10': np.float64(0.0914), 'Acc@20': np.float64(0.1389), 'NDCG@10': np.float64(0.0462), 'NDCG@20': np.float64(0.0581)}
+nyc      st_adagcl_nodenoise    seeds=3 {'Acc@10': np.float64(0.0878), 'Acc@20': np.float64(0.1374), 'NDCG@10': np.float64(0.0468), 'NDCG@20': np.float64(0.0592)}
+nyc      st_adagcl_notime       seeds=3 {'Acc@10': np.float64(0.0569), 'Acc@20': np.float64(0.0931), 'NDCG@10': np.float64(0.0287), 'NDCG@20': np.float64(0.0378)}
+wrote tables and figures to D:\AIT\AIT\AIT\Conference Paper\conference-latex-template - Copy\IEEE-conference-template-062824

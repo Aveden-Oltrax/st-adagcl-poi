@@ -1,0 +1,13 @@
+[lightgcn/nyc/seed1] {'dim': 64, 'layers': 3, 'lr': 0.001, 'l2': 0.0001, 'tau': 0.2, 'lambda_cl': 0.1, 'edge_drop': 0.1, 'eps': 0.1, 'beta': 0.001, 'mask_temp': 0.5, 'scorer_rank': 8, 'denoise_every': 4, 'time': False, 'denoise': True, 'max_epochs': 200, 'eval_every': 5, 'patience': 4, 'batch': 1024}
+epoch   5 0.1s loss {'bpr': 11.581271469593048} val NDCG@20 0.0469 Acc@20 0.1096
+epoch  10 0.1s loss {'bpr': 10.549405038356781} val NDCG@20 0.0482 Acc@20 0.1120
+epoch  15 0.1s loss {'bpr': 9.413966715335846} val NDCG@20 0.0484 Acc@20 0.1120
+epoch  20 0.1s loss {'bpr': 8.807353496551514} val NDCG@20 0.0507 Acc@20 0.1177
+epoch  25 0.1s loss {'bpr': 8.216006577014923} val NDCG@20 0.0526 Acc@20 0.1206
+epoch  30 0.1s loss {'bpr': 7.739337861537933} val NDCG@20 0.0527 Acc@20 0.1215
+epoch  35 0.1s loss {'bpr': 7.27978190779686} val NDCG@20 0.0513 Acc@20 0.1182
+epoch  40 0.1s loss {'bpr': 6.939359962940216} val NDCG@20 0.0508 Acc@20 0.1187
+epoch  45 0.1s loss {'bpr': 6.760479956865311} val NDCG@20 0.0520 Acc@20 0.1220
+epoch  50 0.1s loss {'bpr': 6.385935217142105} val NDCG@20 0.0524 Acc@20 0.1234
+TEST event {'Acc@10': 0.0725, 'NDCG@10': 0.041, 'Acc@20': 0.1085, 'NDCG@20': 0.05, 'MRR@20': 0.0337}
+TEST user  {'Recall@10': 0.0739, 'NDCG@10': 0.0574, 'Recall@20': 0.1113, 'NDCG@20': 0.0702}
