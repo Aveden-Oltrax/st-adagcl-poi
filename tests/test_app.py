@@ -54,3 +54,52 @@ def test_place_lookup_fails_gracefully(monkeypatch):
 
     monkeypatch.setattr(utils.requests, "get", boom)
     assert utils.get_place_name(18.5, 73.8) == "Unknown Location"
+
+
+def test_top_k_never_includes_visited_when_few_pois_remain(app_recommender):
+    # user 2 (raw id 12) has visited 3 of the 4 POIs: only 1 may be returned, even for top_k=5
+    rec = app_recommender
+    out = rec.recommend(2, top_k=5)
+    assert len(out) == 1
+    assert not np.isin(out, rec.get_user_history(2)).any()
+
+
+def test_time_slot_shifts_the_query():
+    from recommender import Recommender, time_slot
+    df = pd.DataFrame({"user": [0], "poi": [5], "user_id": [0], "poi_id": [0]})
+    user = np.zeros((1, 2))
+    items = np.array([[0.0, 0.0], [1.0, 0.0], [0.0, 1.0]])
+    slots = np.zeros((48, 2))
+    slots[time_slot(9, False)] = [1.0, 0.0]
+    slots[time_slot(21, True)] = [0.0, 1.0]
+    rec = Recommender(df, user, items, slots)
+    assert time_slot(23, True) == 47
+    assert rec.recommend(0, top_k=1, slot=time_slot(9, False))[0] == 1
+    assert rec.recommend(0, top_k=1, slot=time_slot(21, True))[0] == 2
+
+
+def test_explicit_model_ids_are_kept():
+    from recommender import Recommender
+    df = pd.DataFrame({"user": [7, 7], "poi": [900, 901], "user_id": [3, 3], "poi_id": [10, 2]})
+    rec = Recommender(df, np.zeros((4, 2)), np.zeros((11, 2)))
+    assert set(rec.get_user_history(3)) == {10, 2}
+    assert rec.poi_mapping == {10: 900, 2: 901}
+
+
+MODEL = APP / "model"
+
+
+@pytest.mark.skipif(not (MODEL / "history.parquet").exists(), reason="run export_app.py first")
+def test_exported_model_ranks_like_the_training_pipeline():
+    from recommender import Recommender, time_slot
+    data = Path(__file__).resolve().parents[1] / "data" / "gowalla"
+    hist = pd.read_parquet(MODEL / "history.parquet")
+    user, item, slot = (np.load(MODEL / f"{n}_emb.npy") for n in ("user", "item", "slot"))
+    rec = Recommender(hist, user, item, slot)
+    seen = pd.concat([pd.read_parquet(data / "train.parquet"), pd.read_parquet(data / "val.parquet")])
+    for uid in (0, 1234, user.shape[0] - 1):
+        s = time_slot(12, False)
+        scores = (user[uid] + slot[s]) @ item.T
+        scores[seen.loc[seen.uid == uid, "iid"].to_numpy()] = -np.inf
+        expected = np.argsort(-scores, kind="stable")[:5]
+        assert np.array_equal(np.sort(rec.recommend(uid, top_k=5, slot=s)), np.sort(expected))
