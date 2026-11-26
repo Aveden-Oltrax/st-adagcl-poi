@@ -9,7 +9,7 @@ Experiment pipeline of the M.E. (Data Science) dissertation *Adaptive Graph Cont
 
 Training uses BPR plus λ·InfoNCE between the two views. At inference only the embeddings and one vector addition are needed.
 
-The Streamlit application that serves the trained model is in the companion repository `st-adagcl-poi-app`.
+The Streamlit application that serves the trained model is in the companion repository [st-adagcl-poi-app](https://github.com/Aveden-Oltrax/st-adagcl-poi-app).
 
 ## Setup
 Requires Python 3.12. A CUDA GPU is recommended for Gowalla (the experiments used a GTX 1660 Ti).
