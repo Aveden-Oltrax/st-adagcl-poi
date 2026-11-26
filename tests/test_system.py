@@ -60,6 +60,8 @@ def test_prepared_data_matches_statistics(name):
 def test_saved_model_serves_fast_and_masks_history(name):
     import data
     emb = RESULTS / name / "st_adagcl_seed0_emb"
+    if not (emb / "user_emb.npy").exists():
+        pytest.skip("trained embeddings are not in git; train.py --save-emb writes them")
     ue, ie, se = (np.load(emb / f) for f in ["user_emb.npy", "item_emb.npy", "slot_emb.npy"])
     ds = data.Dataset(name, torch.device("cpu"))
     seen = ds.mask_test
