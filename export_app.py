@@ -1,6 +1,6 @@
 """Export a trained ST-AdaGCL model and its data for the Streamlit application.
 
-Usage: python export_app.py [--dataset gowalla] [--tag st_adagcl] [--seed 0] [--out ../POI-RECOMMENDER/model]
+Usage: python export_app.py [--dataset gowalla] [--tag st_adagcl] [--seed 0] [--out ../st-adagcl-poi-app/model]
 Needs the embeddings written by `train.py --save-emb` and the splits written by prepare.py.
 Writes user_emb.npy, item_emb.npy, slot_emb.npy, pois.parquet (iid, poi, lat, lon) and
 history.parquet (train + validation check-ins, most recent first) into the output folder.
@@ -21,7 +21,7 @@ def main():
     ap.add_argument("--dataset", default="gowalla")
     ap.add_argument("--tag", default="st_adagcl")
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--out", default=str(ROOT.parent / "POI-RECOMMENDER" / "model"))
+    ap.add_argument("--out", default=str(ROOT.parent / "st-adagcl-poi-app" / "model"))
     args = ap.parse_args()
 
     emb = ROOT / "results" / args.dataset / f"{args.tag}_seed{args.seed}_emb"

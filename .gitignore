@@ -8,3 +8,6 @@ data/
 
 # trained embeddings (re-created by train.py --save-emb)
 results/**/*_emb/
+
+# tables and figures written by make_tables.py when no paper folder is present
+paper_out/

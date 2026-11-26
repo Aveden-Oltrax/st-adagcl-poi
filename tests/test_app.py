@@ -1,4 +1,8 @@
-"""Tests for the Streamlit demo's recommendation logic (POI-RECOMMENDER/recommender.py, utils.py)."""
+"""Tests for the Streamlit app's recommendation logic (st-adagcl-poi-app: recommender.py, utils.py).
+
+The app is a separate repository, expected next to this one; set APP_DIR to use another location.
+"""
+import os
 import sys
 from pathlib import Path
 
@@ -6,8 +10,8 @@ import numpy as np
 import pandas as pd
 import pytest
 
-APP = Path(__file__).resolve().parents[2] / "POI-RECOMMENDER"
-pytestmark = pytest.mark.skipif(not (APP / "recommender.py").exists(), reason="demo app not found")
+APP = Path(os.environ.get("APP_DIR", Path(__file__).resolve().parents[2] / "st-adagcl-poi-app"))
+pytestmark = pytest.mark.skipif(not (APP / "recommender.py").exists(), reason="app repository not found (set APP_DIR)")
 sys.path.insert(0, str(APP))
 
 

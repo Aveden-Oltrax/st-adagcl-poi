@@ -1,10 +1,11 @@
 """Aggregate results/*.json into LaTeX tables and PDF figures for the conference paper.
 
-Usage: python make_tables.py
-Writes into the paper folder: tables/{datasets,main,ablation,efficiency}.tex, figures/{sparsity,lambda}.pdf
-and prints a plain-text summary.
+Usage: python make_tables.py   (set PAPER_DIR to choose the output folder)
+Writes tables/{datasets,main,ablation,efficiency}.tex and figures/{sparsity,lambda}.pdf into the paper
+folder (default: the local conference-paper folder if present, else ./paper_out) and prints a plain-text summary.
 """
 import json
+import os
 from collections import defaultdict
 from pathlib import Path
 
@@ -15,7 +16,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 ROOT = Path(__file__).parent
-PAPER = ROOT.parents[1] / "Conference Paper" / "conference-latex-template - Copy" / "IEEE-conference-template-062824"
+_LOCAL_PAPER = (ROOT.parents[1] / "Conference Paper" / "conference-latex-template - Copy"
+                / "IEEE-conference-template-062824")
+PAPER = Path(os.environ.get("PAPER_DIR", _LOCAL_PAPER if _LOCAL_PAPER.exists() else ROOT / "paper_out"))
 TABLES, FIGURES = PAPER / "tables", PAPER / "figures"
 DATASETS = [("gowalla", "Gowalla"), ("nyc", "Foursquare-NYC")]
 MAIN = [("mostpop", "MostPop"), ("mf", "MF-BPR"), ("lightgcn", "LightGCN"), ("sgl", "SGL"),
